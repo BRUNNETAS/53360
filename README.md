@@ -9,6 +9,6 @@ Analizador sintáctico desarrollado con ANTLR4 y JavaScript.
 - ANTLR 4.9.3
 
 ## Instalación
-
-```bash
-npm install
+- Paso 1: Clonar el repositorio desde el VS CODE.
+- Paso 2: Abrir una terminal nueva y colocar "npm install" para instalar las dependencias.
+- Paso 3: Ejecutar el programa mediante la terminal con el code "node index.js"
