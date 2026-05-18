@@ -1,0 +1,4 @@
+regla error2 {
+ cuando intentoAccesoFueraHorario
+ entonces hackearSistema
+}

@@ -1,0 +1,4 @@
+regla error {
+ cuando intentoAccesoFueraHorario
+ agregarUsuarioAListaNegra
+}
